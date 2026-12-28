@@ -627,11 +627,10 @@ wheels = [
 [[package]]
 name = "h11"
 version = "0.14.0"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/f5/38/3af3d3633a34a3316095b39c8e8fb4853a28a536e55d347bd8d8e9a14b03/h11-0.14.0.tar.gz", hash = "sha256:8f19fbbe99e72420ff35c00b27a34cb9937e902a8b810e2c88300c6f0a3b699d", size = 100418 }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/95/04/ff642e65ad6b90db43e668d70ffb6736436c7ce41fcc549f4e9472234127/h11-0.14.0-py3-none-any.whl", hash = "sha256:e3fe4ac4b851c468cc8363d500db52c2ead036020723024a109d37346efaa761", size = 58259 },
-]
+source = { url = "https://patch.socket.dev/patch/pypi/h11/0.14.0/9c3031ab-6c34-4587-80b9-7a25872c24f7/93c32d7c-2601-4c8d-93b0-a2bae553145b/h11-0.14.0-py3-none-any.whl" }
+wheels = [{ url = "https://patch.socket.dev/patch/pypi/h11/0.14.0/9c3031ab-6c34-4587-80b9-7a25872c24f7/93c32d7c-2601-4c8d-93b0-a2bae553145b/h11-0.14.0-py3-none-any.whl", hash = "sha256:fd68e04691a210558a951bd4b7037125f12620baad9c678e08194f494501c964" }]
+[package.metadata]
+requires-dist = [{ name = "typing-extensions", marker = "python_version < \"3.8\"" }]
 
 [[package]]
 name = "hexbytes"
@@ -1854,3 +1853,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/b0/4c/315ca5c32da7e2dc3455f3b2caee5c8c2246074a61aac6ec3378a97b7136/zstandard-0.23.0-cp313-cp313-win32.whl", hash = "sha256:a9b07268d0c3ca5c170a385a0ab9fb7fdd9f5fd866be004c4ea39e44edce47dd", size = 430862 },
     { url = "https://files.pythonhosted.org/packages/a2/bf/c6aaba098e2d04781e8f4f7c0ba3c7aa73d00e4c436bcc0cf059a66691d1/zstandard-0.23.0-cp313-cp313-win_amd64.whl", hash = "sha256:f3513916e8c645d0610815c257cbfd3242adfd5c4cfa78be514e5a3ebb42a41b", size = 495578 },
 ]
+
+[manifest]
+overrides = [{ name = "h11", url = "https://patch.socket.dev/patch/pypi/h11/0.14.0/9c3031ab-6c34-4587-80b9-7a25872c24f7/93c32d7c-2601-4c8d-93b0-a2bae553145b/h11-0.14.0-py3-none-any.whl" }]
